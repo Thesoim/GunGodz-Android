@@ -2,6 +2,8 @@
 
 <img src="assets/images/cover.jpg" width="640" alt="Gun Godz Android Port">
 
+<img src="assets/branding/gungodz-banner.svg" width="900" alt="Gun Godz Android Port Banner">
+
 # Gun Godz — Android Port
 
 ### Native Android port of the Vlambeer classic running the original GameMaker runner on your phone
