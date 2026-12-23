@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#232323"/><stop offset="0.55" stop-color="#2b2f36"/><stop offset="1" stop-color="#1a1d22"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6d67c"/><stop offset="0.45" stop-color="#e3b83e"/><stop offset="1" stop-color="#9c7414"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <g fill="#000" opacity="0.55">
+    <rect x="150" y="70" width="330" height="46" rx="8" transform="rotate(-24 315 93)"/>
+    <rect x="720" y="70" width="330" height="46" rx="8" transform="rotate(24 885 93)"/>
+    <rect x="150" y="300" width="330" height="46" rx="8" transform="rotate(24 315 323)"/>
+    <rect x="720" y="300" width="330" height="46" rx="8" transform="rotate(-24 885 323)"/>
+  </g>
+  <polygon points="600,78 735,310 465,310" fill="#f4f4f4"/>
+  <ellipse cx="600" cy="215" rx="72" ry="40" fill="#fff" stroke="#111" stroke-width="7"/>
+  <ellipse cx="600" cy="215" rx="17" ry="30" fill="#111"/>
+  <text x="600" y="252" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="104" font-weight="900" letter-spacing="2" fill="url(#gold)" stroke="#111" stroke-width="3">GUN GODZ</text>
+  <text x="600" y="352" text-anchor="middle" font-family="Courier New, monospace" font-size="24" letter-spacing="8" fill="#e8e8e8">ANDROID PORT</text>
+  <rect x="430" y="368" width="340" height="4" fill="#e3b83e"/>
+  <text x="600" y="400" text-anchor="middle" font-family="Courier New, monospace" font-size="16" letter-spacing="4" fill="#9aa3ad">PRESENTED BY VLAMBEER AND VENUS PATROL</text>
+</svg>
